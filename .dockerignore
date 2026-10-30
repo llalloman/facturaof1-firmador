@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+android
+.local-rollback
+.npm-cache
+.env
+.env.*
+coverage
+*.log
