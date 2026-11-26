@@ -13,7 +13,7 @@ const PUBLIC_ROUTE_PREFIXES = [
   '/login', '/registro', '/firmador/registro', '/recuperar-password',
   '/cambiar-password', '/verificar-email', '/terminos', '/privacidad',
   '/terminos-y-condiciones', '/politica-privacidad', '/solicitar-demo',
-  '/solicitar-firma-electronica', '/firmador/validar',
+  '/firmador/validar',
 ];
 
 /** Routes that belong to platform ownership, not tenant FacturaOF1 operation. */
@@ -51,7 +51,6 @@ export const FIRMADOR_ALLOWED_PREFIXES = [
   '/verificar-email',
   '/terminos',
   '/privacidad',
-  '/solicitar-firma-electronica',
 ];
 
 export function isProductRouteAllowed(pathname: string, target = PRODUCT_TARGET): boolean {
